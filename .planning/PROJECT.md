@@ -24,7 +24,7 @@ None yet. Validate through playable rounds.
 - [ ] See the countdown and running score, then get the final score when the round ends.
 - [ ] Retry with the same settings or return to setup to change them.
 - [ ] Use the Still visual direction throughout setup, gameplay, and results.
-- [ ] Return to a progress view that shows completed rounds over time.
+- [ ] Return to a Progress view with a score chart and round history.
 
 ### Out of Scope
 
@@ -40,7 +40,7 @@ None yet. Validate through playable rounds.
 
 ### Progress Tracking
 
-The player wants to see whether practice is making them faster over time. The proposed v1 flow shows a personal best on the results screen and a separate Progress view with a score trend and recent rounds. Default the view to the configuration the player just used. Group comparable rounds by duration, enabled operations, and effective operand ranges so changing the difficulty or using a custom range starts a separate comparison. Store each completed round with its timestamp, score, and settings. Browser-local history is the proposed default for v1.
+The player wants to see whether practice is making them faster over time. The Progress view will plot scores from completed rounds on a chart and show recent rounds. The proposed v1 flow shows a personal best on the results screen and opens Progress on the configuration the player just used. Group comparable rounds by duration, enabled operations, and effective operand ranges. Store each completed round with its timestamp, score, and settings. Browser-local history is the proposed default for v1.
 
 ### Quality-of-Life Ideas to Scope
 
