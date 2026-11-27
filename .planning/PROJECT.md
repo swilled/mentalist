@@ -12,19 +12,14 @@ Players can get into a round immediately and stay focused on doing the math as q
 
 ### Validated
 
-None yet. Validate through playable rounds.
+- Timed arithmetic with configurable durations, operations, presets, and custom ranges.
+- Immediate answer checking, a watch-style countdown, and keyboard replay.
+- Browser-local history, comparable score charts, and personal bests.
+- Responsive Still design across setup, play, results, and progress.
 
 ### Active
 
-- [ ] Start a two-minute, Standard-difficulty round with all four operations using the default setup.
-- [ ] Choose a duration, any non-empty set of operations, and an Easy, Standard, or Hard difficulty preset before starting.
-- [ ] Set custom addition and multiplication operand ranges in an advanced setup control. Generate subtraction and division from the corresponding inverse problems.
-- [ ] See one problem at a time and begin typing in the focused answer field as soon as the round starts.
-- [ ] Advance as soon as the typed answer matches, earn one point per correct answer, and keep working on the current problem when the input is incorrect.
-- [ ] See the countdown and running score, then get the final score when the round ends.
-- [ ] Retry with the same settings or return to setup to change them.
-- [ ] Use the Still visual direction throughout setup, gameplay, and results.
-- [ ] Return to a Progress view with a score chart and round history.
+No active milestone. See the [v1.0 archive](MILESTONES.md).
 
 ### Out of Scope
 
@@ -40,13 +35,7 @@ None yet. Validate through playable rounds.
 
 ### Progress Tracking
 
-The player wants to see whether practice is making them faster over time. The Progress view will plot scores from completed rounds on a chart and show recent rounds. The proposed v1 flow shows a personal best on the results screen and opens Progress on the configuration the player just used. Group comparable rounds by duration, enabled operations, and effective operand ranges. Store each completed round with its timestamp, score, and settings. Browser-local history is the proposed default for v1.
-
-### Quality-of-Life Ideas to Scope
-
-- Let players retry from results with the keyboard so they can play consecutive rounds without reaching for the mouse.
-- Remember the last-used settings on the device and offer a way to restore the default round.
-- Consider a compact mobile setup and a numeric keyboard that leaves the problem and countdown visible.
+Mentalist stores completed rounds in the current browser. Personal bests and the score chart use the same duration, enabled operations, and effective operand ranges to compare rounds. Exact dates and scores remain available in the history table.
 
 ## Constraints
 
@@ -71,4 +60,4 @@ Review this brief after each phase. Move verified requirements to Validated, rec
 After each milestone, review the core value, scope boundaries, and project context against the shipped game.
 
 ---
-*Last updated 2026-11-25 after project discovery.*
+*Last updated 2026-11-26 after the v1.0 milestone.*
